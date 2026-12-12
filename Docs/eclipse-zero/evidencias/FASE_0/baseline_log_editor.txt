@@ -1,0 +1,39 @@
+# Baseline da Fase 0 — extraído do log do editor (somente leitura), 2026-12-11
+Log: Saved/Logs/EclipseZero.log (editor aberto às 21:45:59, horário local; o log usa UTC, +3 h).
+
+## Abertura do editor
+[2026.12.12-00.46.19:881][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2026.12.12-00.46.20:009][  0]LogWorldPartition: UWorldPartition::Initialize : World = /Game/EclipseZero/Maps/L_Eclipse_Mundo.L_Eclipse_Mundo, World Type = Editor, IsMain
+Avisos e erros até 'Engine is initialized' (por categoria):
+     14 LogAutomationTest: Error:
+      2 LogSlateStyle: Warning:
+      2 LogConsoleManager: Warning:
+      1 LogTextureGraph: Warning:
+      1 LogModelContextProtocol: Warning:
+Exemplos:
+[2026.12.12-00.46.01:348][  0]LogConsoleManager: Warning: Setting the console variable 'r.Shadow.Virtual.Enable' with 'SetByScalability' was ignored as it is lower priority than the previous 'SetByPro
+[2026.12.12-00.46.01:351][  0]LogConsoleManager: Warning: Setting the console variable 'r.Shadow.Virtual.Enable' with 'SetByScalability' was ignored as it is lower priority than the previous 'SetByPro
+[2026.12.12-00.46.11:825][  0]LogSlateStyle: Warning: Não foi possível o estilo de Widget do Slate “MetaHumanAuthenticationMenu”. Usando FButtonStyle padrões.
+[2026.12.12-00.46.14:459][  0]LogTextureGraph: Warning: serialize Var v-1: NOT FOUND for None
+[2026.12.12-00.46.14:480][  0]LogAutomationTest: Error: Condition failed
+[2026.12.12-00.46.17:945][  0]LogModelContextProtocol: Warning: Data transmitted via this plugin to your connected LLM service is Licensed Technology under the UE EULA. You are responsible for ensurin
+Depois da abertura: LogModelContextProtocol Error 'Call to unknown method server/discover' a cada conexão de cliente MCP (do cliente, não do jogo).
+
+## Partida do PIE (iniciado por outra sessão às 21:52:48)
+[2026.12.12-00.52.48:685][ 96]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.12-00.52.48:698][ 96]LogPlayLevel: Creating play world package: /Game/EclipseZero/Maps/UEDPIE_0_L_Eclipse_Mundo
+[2026.12.12-00.52.49:204][ 96]LogWorld: Bringing World /Game/EclipseZero/Maps/UEDPIE_0_L_Eclipse_Mundo.L_Eclipse_Mundo up for play (max tick rate 3) at 2026.12.11-21.52.4
+[2026.12.12-00.53.10:118][ 96]PIE: Tempo inicial total de reprodução no editor: 21,464 s
+Avisos e erros entre o início e +30 s (sem MCP):
+[2026.12.12-00.53.15:560][101]LogCharacterMovement: Warning: GetSimulationTimeStep() - Max iterations 8 hit while remaining time 0.080015 > MaxSimulationTimeStep (0.050) for 'BP_Enemy_LoboRaiz_C_UAID_
+[2026.12.12-00.53.16:043][102]LogCharacterMovement: Warning: GetSimulationTimeStep() - Max iterations 8 hit while remaining time 0.073677 > MaxSimulationTimeStep (0.050) for 'BP_Enemy_LoboRaiz_C_UAID_
+
+## Memória no PIE (memreport -full da outra sessão, 21:54:07)
+Arquivo: Saved/Profiling/MemReports/UEDPIE_0_L_Eclipse_Mundo-WindowsEditor-12.11-21.54.07/Pid13276_UEDPIE_0_L_Eclipse_Mundo-WindowsEditor-11-21.54.07.memreport
+Process Physical Memory: 14120.61 MB used, 17324.08 MB peak
+Process Virtual Memory: 23648.61 MB used, 25542.03 MB peak
+Physical Memory: 28924.24 MB used,  3746.63 MB free, 32670.88 MB total
+
+## Saves do usuário (hash, para provar que nada foi gravado)
+6322fa04cce274cc5a58e0dc1401b048dc990bccffe3a796eb232bb93494c5a1 *Saved/SaveGames/EZ_Espaco_0.sav
+70e87033b3de5b25ed3c5cfbbdd05d47068343461903b28148c229b91cd7f5ea *Saved/SaveGames/EZ_Espaco_0_reserva.sav
