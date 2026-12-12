@@ -1,0 +1,20 @@
+{
+  "_doc": "Pesos rígidos das peças de METAL do Kael v2 (Tools/ArmorPipeline/repesar_rigido.py). Ossos auxiliares/corretivos do MetaHuman (twist, twistCor, _out/_fwd/_bck/_in, pec, scap, latissimus, knee, metacarpos, dedos dos pés) passam para o osso principal (o ancestral principal mais próximo). 'redirecionar': prefixo do osso principal -> outro principal (mesmo lado; ossos sem lado usam o lado do vértice). 'faixa_cm': largura da transição entre regiões (só nas juntas). Tecidos (Subarmadura, calça, manto) não entram: continuam com pesos de pele.",
+  "Fantasy_Armor": {
+    "faixa_cm": 3.0,
+    "redirecionar": {"upperarm": "clavicle", "lowerarm": "clavicle", "hand": "clavicle", "neck_02": "neck_01", "head": "neck_01"}
+  },
+  "Tassete_Asa_de_Corvo": {
+    "faixa_cm": 2.5,
+    "redirecionar": {"lowerarm": "upperarm", "hand": "upperarm", "spine_03": "clavicle", "spine_04": "clavicle",
+                     "spine_05": "clavicle", "neck_01": "clavicle", "neck_02": "clavicle"}
+  },
+  "Armored_Gauntlet": {
+    "faixa_cm": 1.2,
+    "redirecionar": {"upperarm": "lowerarm", "clavicle": "lowerarm"}
+  },
+  "Botas_Alta_Fenda": {
+    "faixa_cm": 2.0,
+    "redirecionar": {"thigh": "calf", "pelvis": "calf"}
+  }
+}

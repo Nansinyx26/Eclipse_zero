@@ -1,0 +1,18 @@
+{
+ "_doc": "Preset 'manto pesado' (prompt FISICA_ROUPAS §8: mais massa, mais inércia, menos oscilação nas pontas). Campos do FEZClothPreset (Source/EclipseZero/Armor/EZClothLibrary.h) em snake_case. v2 (2026-12-05): mais pesado e amortecido — na v1 (densidade 0,6) o manto abria como asa na corrida e no giro.",
+ "density": 0.9,
+ "edge_stiffness": 1.0,
+ "bending_stiffness": 0.8,
+ "damping": 0.08,
+ "local_damping": 0.12,
+ "collision_thickness": 1.5,
+ "friction": 0.6,
+ "use_ccd": true,
+ "use_self_collisions": false,
+ "linear_velocity_scale": 0.65,
+ "angular_velocity_scale": 0.6,
+ "drag": 0.06,
+ "lift": 0.03,
+ "gravity_scale": 1.0,
+ "iterations": 2
+}

@@ -1,0 +1,223 @@
+{
+ "_doc": "Encaixe das peças Meshy no corpo do Kael v2 (Tools/ArmorPipeline/vestir_previa.py). z = [baixo, cima] em metros (chão 0); xy = centro; espelhar = par em -X.",
+ "corpo": "Data/MetaHuman/Kael/SKM_Kael_Corpo_v2.fbx",
+ "pecas": {
+  "fantasy_pants": {
+   "z": [
+    0.07,
+    1.11
+   ],
+   "xy": [
+    0,
+    -0.01
+   ],
+   "sx": 1.14,
+   "sy": 1.12,
+   "camadas_abaixo": [
+    "Subarmadura_Tecno"
+   ]
+  },
+  "Fantasy Armor": {
+   "z": [
+    0.765,
+    1.7
+   ],
+   "xy": [
+    0,
+    -0.01
+   ],
+   "sx": 1.24,
+   "sy": 1.32,
+   "camadas_abaixo": [
+    "Subarmadura_Tecno",
+    "Tassete_Asa_de_Corvo"
+   ]
+  },
+  "Botas Alta-Fenda": {
+   "auto_pe": true,
+   "z": [
+    -0.03,
+    0.63
+   ],
+   "xy": [
+    0.13,
+    -0.1
+   ],
+   "sx": 1.22,
+   "sy": 1.14,
+   "espelhar": true,
+   "espelho_antes": false,
+   "alargar_pe": {
+    "ate_z": 0.12,
+    "fade_z": 0.22,
+    "fator_x": 1.32,
+    "fator_y": 1.07
+   }
+  },
+  "Armored Gauntlet": {
+   "seg": [
+    "lowerarm_l",
+    "middle_03_l:ponta"
+   ],
+   "estender": [
+    0.03,
+    0.005
+   ],
+   "rolo": 140,
+   "espelho_antes": true,
+   "esc": 1.1,
+   "sx": 1.28,
+   "sy": 1.28,
+   "pose": {
+    "maos": [
+     "l",
+     "r"
+    ]
+   },
+   "espelhar": true,
+   "camadas_abaixo": [
+    "Subarmadura_Tecno"
+   ]
+  },
+  "Manto do Abismo Rachado": {
+   "z": [
+    0.22,
+    1.62
+   ],
+   "xy": [
+    0,
+    0.16
+   ],
+   "juntar_ossos": {
+    "thigh": "pelvis",
+    "calf": "pelvis",
+    "foot": "pelvis",
+    "ball": "pelvis",
+    "upperarm": "clavicle",
+    "lowerarm": "clavicle",
+    "hand": "clavicle"
+   }
+  },
+  "Subarmadura Tecno": {
+   "z": [
+    0.95,
+    1.67
+   ],
+   "xy": [
+    0,
+    -0.005
+   ],
+   "sx": 1.12,
+   "sy": 1.15,
+   "pose": {
+    "alinhar": [
+     [
+      "upperarm_l",
+      [
+       0.41,
+       -0.087,
+       -0.908
+      ]
+     ],
+     [
+      "upperarm_r",
+      [
+       -0.41,
+       -0.087,
+       -0.908
+      ]
+     ]
+    ],
+    "endireitar": [
+     [
+      "lowerarm_l",
+      "upperarm_l"
+     ],
+     [
+      "lowerarm_r",
+      "upperarm_r"
+     ]
+    ],
+    "maos": [
+     "l",
+     "r"
+    ]
+   }
+  },
+  "Tassete Asa-de-Corvo": {
+   "seg": [
+    "upperarm_l",
+    "lowerarm_l"
+   ],
+   "estender": [
+    0.07,
+    0.03
+   ],
+   "rolo": 15,
+   "espelho_antes": false,
+   "esc": 1.1,
+   "sx": 1.35,
+   "sy": 1.35,
+   "espelhar": true,
+   "camadas_abaixo": [
+    "Subarmadura_Tecno"
+   ]
+  },
+  "Elmo Corvo-Rachado": {
+   "rot": [
+    0,
+    0,
+    -90
+   ],
+   "z": [
+    1.55,
+    2.0
+   ],
+   "xy": [
+    0,
+    -0.01
+   ],
+   "osso_unico": "head"
+  },
+  "calça_kael": {
+   "slug": "Calca_Kael",
+   "z": [
+    0.08,
+    1.1
+   ],
+   "xy": [
+    0,
+    -0.01
+   ],
+   "sx": 1.06,
+   "sy": 1.08,
+   "camadas_abaixo": [
+    "Subarmadura_Tecno"
+   ]
+  },
+  "Botas Alta-Fenda fix": {
+   "auto_pe": true,
+   "z": [
+    -0.03,
+    0.63
+   ],
+   "xy": [
+    0.13,
+    -0.1
+   ],
+   "sx": 1.06,
+   "sy": 1.02,
+   "espelhar": true,
+   "espelho_antes": false,
+   "alargar_pe": {
+    "ate_z": 0.12,
+    "fade_z": 0.22,
+    "fator_x": 1.22,
+    "fator_y": 1.0
+   },
+   "arquivo": "SourceArt/Armor/Raw/Botas Alta-Fenda.glb",
+   "slug": "Botas_Alta_Fenda_fix",
+   "_doc": "2026-12-11 pedido do usuário \"bota muito gorda\": cópia mais fina (original: sx 1.22, sy 1.14, pé 1.32/1.07)"
+  }
+ }
+}

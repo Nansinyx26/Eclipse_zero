@@ -1,0 +1,39 @@
+# Eclipse Zero · o que NÃO vai para o Git (2026-12-12)
+# O repositório remoto (github.com/Nansinyx26/Eclipse_zero) é PÚBLICO: conteúdo licenciado do Fab/Marketplace
+# não pode ser redistribuído, e o GitHub gratuito tem ~10 GiB de LFS. Decisão sobre o Content próprio: pendente.
+
+# Gerado pela Unreal / Visual Studio
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+*.slnx
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+# Conteúdo binário do projeto (59 GB; quase todo de terceiros)
+Content/
+
+# Plugins de terceiros (Fab) e saídas de build dos plugins
+Plugins/Volumetr9070bee88284V1/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Dados gerados por scripts (refazíveis) e arte-fonte (8 GB, inclui material de terceiros)
+Data/
+SourceArt/
+
+# Segredos: chaves de API só no ambiente (Meshy, ElevenLabs etc.)
+.env
+*.env
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc

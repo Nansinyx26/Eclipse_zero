@@ -1,0 +1,573 @@
+{
+ "_comentario": "Caminho no original -> asset na Unreal. Atualizado pelos scripts de Tools/Import. 'problema' = importado, mas com pendência.",
+ "importados": {
+  "Edifício_Cyberpunk.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Cyberpunk/Edificio_Cyberpunk/StaticMeshes/SM_Edificio_Cyberpunk",
+   "data": "2026-11-20",
+   "problema": "escala real aplicada no ator (x9,775), não no asset"
+  },
+  "assets/Creatures/Enemies/lobo_raiz/lobo_raiz.glb": {
+   "unreal": "/Game/EclipseZero/Characters/Enemies/LoboRaiz/lobo_raiz/SkeletalMeshes/corpo",
+   "data": "2026-11-20",
+   "problema": "4 níveis de detalhe vieram como malhas separadas (corpo, corpo_LOD1..3): juntar como LODs"
+  },
+  "assets/armas/eclipse/drakos_machado.glb": {
+   "unreal": "/Game/EclipseZero/Weapons/Drakos/drakos_machado/StaticMeshes/drakos_machado",
+   "data": "2026-11-20"
+  },
+  "assets/armas/eclipse/drakos_martelo.glb": {
+   "unreal": "/Game/EclipseZero/Weapons/Drakos/drakos_martelo/StaticMeshes/drakos_martelo",
+   "data": "2026-11-20"
+  },
+  "assets/armas/eclipse/kael_espada_oficial.glb": {
+   "unreal": "/Game/EclipseZero/Weapons/Kael/kael_espada_oficial/StaticMeshes/kael_espada_oficial",
+   "data": "2026-11-20"
+  },
+  "assets/armas/eclipse/lyra_arco.glb": {
+   "unreal": "/Game/EclipseZero/Weapons/Lyra/lyra_arco/StaticMeshes/lyra_arco",
+   "data": "2026-11-20"
+  },
+  "assets/armas/eclipse/orion_laminas_v2.glb": {
+   "unreal": "/Game/EclipseZero/Weapons/Orion/orion_laminas_v2/StaticMeshes/orion_laminas_v2",
+   "data": "2026-11-20"
+  },
+  "assets/armas/eclipse/orion_secundaria.glb": {
+   "unreal": "/Game/EclipseZero/Weapons/Orion/orion_secundaria/StaticMeshes/orion_secundaria",
+   "data": "2026-11-20"
+  },
+  "assets/armas/eclipse/sera_bastao.glb": {
+   "unreal": "/Game/EclipseZero/Weapons/Sera/sera_bastao/StaticMeshes/sera_bastao",
+   "data": "2026-11-20"
+  },
+  "assets/armas/eclipse/sera_drone.glb": {
+   "unreal": "/Game/EclipseZero/Weapons/Sera/sera_drone/StaticMeshes/sera_drone",
+   "data": "2026-11-20"
+  },
+  "assets/baús/Bau_Comun.glb": {
+   "unreal": "/Game/EclipseZero/Environments/Props/Chests/Comum/SM_Bau_Comum",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/baús/Bau_Raro.glb": {
+   "unreal": "/Game/EclipseZero/Environments/Props/Chests/Raro/SM_Bau_Raro",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/modelos/drakos.glb": {
+   "unreal": "/Game/EclipseZero/Characters/Heroes/Drakos/Mesh/drakos/StaticMeshes/drakos",
+   "data": "2026-11-20",
+   "problema": "sem esqueleto: precisa de rigging (Fase 7)"
+  },
+  "assets/modelos/kael_meshy.glb": {
+   "unreal": "/Game/EclipseZero/Characters/Heroes/Kael/Mesh/kael_meshy/StaticMeshes/kael_meshy",
+   "data": "2026-11-20",
+   "problema": "rig próprio (Data/Rigged/kael_rig.glb → Characters/Heroes/Kael/Rig); animações-base do manequim UE5 (temporárias)"
+  },
+  "assets/modelos/lyra.glb": {
+   "unreal": "/Game/EclipseZero/Characters/Heroes/Lyra/Mesh/lyra/StaticMeshes/lyra",
+   "data": "2026-11-20",
+   "problema": "sem esqueleto: precisa de rigging (Fase 7)"
+  },
+  "assets/modelos/orion.glb": {
+   "unreal": "/Game/EclipseZero/Characters/Heroes/Orion/Mesh/orion/StaticMeshes/orion",
+   "data": "2026-11-20",
+   "problema": "sem esqueleto: precisa de rigging (Fase 7)"
+  },
+  "assets/modelos/sera.glb": {
+   "unreal": "/Game/EclipseZero/Characters/Heroes/Sera/Mesh/sera/StaticMeshes/sera",
+   "data": "2026-11-20",
+   "problema": "sem esqueleto: precisa de rigging (Fase 7)"
+  },
+  "assets/models/arquitetura/armeiro.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/armeiro/SM_armeiro",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/balcao.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/balcao/SM_balcao",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/balcao_neon.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/balcao_neon/SM_balcao_neon",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/banco.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/banco/SM_banco",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/banqueta_neon.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/banqueta_neon/SM_banqueta_neon",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/barril.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/barril/SM_barril",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/boneco_treino.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/boneco_treino/SM_boneco_treino",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/cabine_dj.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/cabine_dj/SM_cabine_dj",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/cadeira.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/cadeira/SM_cadeira",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/caixa_som.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/caixa_som/SM_caixa_som",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/caixote.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/caixote/SM_caixote",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/cama.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/cama/SM_cama",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/casa_a.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/casa_a/SM_casa_a",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/casa_b.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/casa_b/SM_casa_b",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/casa_c.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/casa_c/SM_casa_c",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/coluna_holo.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/coluna_holo/SM_coluna_holo",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/conselho.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/conselho/SM_conselho",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/estandarte_rubro.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/estandarte_rubro/SM_estandarte_rubro",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/estante.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/estante/SM_estante",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/hospedaria.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/hospedaria/SM_hospedaria",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/lampiao_rua.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/lampiao_rua/SM_lampiao_rua",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/lareira.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/lareira/SM_lareira",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/mesa.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/mesa/SM_mesa",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/mesa_alta_neon.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/mesa_alta_neon/SM_mesa_alta_neon",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/pista_led.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/pista_led/SM_pista_led",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/prateleira_bar.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/prateleira_bar/SM_prateleira_bar",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/quartel.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/quartel/SM_quartel",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/sofa_neon.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/sofa_neon/SM_sofa_neon",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/arquitetura/taverna.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Arquitetura/taverna/SM_taverna",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/arco_braseiros.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/arco_braseiros/SM_arco_braseiros",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/arvore_1.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/arvore_1/SM_arvore_1",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/arvore_3.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/arvore_3/SM_arvore_3",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/arvore_4.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/arvore_4/SM_arvore_4",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/arvore_5.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/arvore_5/SM_arvore_5",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/arvore_6.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/arvore_6/SM_arvore_6",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/banca_ceramica.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/banca_ceramica/SM_banca_ceramica",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/blue_roof_cottage.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/blue_roof_cottage/SM_blue_roof_cottage",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/cachoeira.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/cachoeira/SM_cachoeira",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/cais_com_barco.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/cais_com_barco/SM_cais_com_barco",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/canhao_medieval.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/canhao_medieval/SM_canhao_medieval",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/casa_moinho_beira_do_rio.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/casa_moinho_beira_do_rio/SM_casa_moinho_beira_do_rio",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/escadaria_ruinas.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/escadaria_ruinas/SM_escadaria_ruinas",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/estrutura_md_1.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/estrutura_md_1/SM_estrutura_md_1",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/estrutura_md_10.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/estrutura_md_10/SM_estrutura_md_10",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/estrutura_md_12.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/estrutura_md_12/SM_estrutura_md_12",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/estrutura_md_13.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/estrutura_md_13/SM_estrutura_md_13",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/estrutura_md_14.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/estrutura_md_14/SM_estrutura_md_14",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/estrutura_md_15.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/estrutura_md_15/SM_estrutura_md_15",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/estrutura_md_16.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/estrutura_md_16/SM_estrutura_md_16",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/estrutura_md_17.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/estrutura_md_17/SM_estrutura_md_17",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/estrutura_md_2.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/estrutura_md_2/SM_estrutura_md_2",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/estrutura_md_4.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/estrutura_md_4/SM_estrutura_md_4",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/estrutura_md_5.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/estrutura_md_5/SM_estrutura_md_5",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/estrutura_md_6.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/estrutura_md_6/SM_estrutura_md_6",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/estrutura_md_7.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/estrutura_md_7/SM_estrutura_md_7",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/estrutura_md_8.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/estrutura_md_8/SM_estrutura_md_8",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/estrutura_md_9.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/estrutura_md_9/SM_estrutura_md_9",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/fast_travel.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/fast_travel/SM_fast_travel",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/forno_pedra.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/forno_pedra/SM_forno_pedra",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/hearthside_forge.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/hearthside_forge/SM_hearthside_forge",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/item_ambiente_md_1.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/item_ambiente_md_1/SM_item_ambiente_md_1",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/item_ambiente_md_2.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/item_ambiente_md_2/SM_item_ambiente_md_2",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/item_ambiente_md_3.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/item_ambiente_md_3/SM_item_ambiente_md_3",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/item_ambiente_md_4.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/item_ambiente_md_4/SM_item_ambiente_md_4",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/item_ambiente_md_7.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/item_ambiente_md_7/SM_item_ambiente_md_7",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/item_ambiente_md_8.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/item_ambiente_md_8/SM_item_ambiente_md_8",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/item_ambiente_md_9.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/item_ambiente_md_9/SM_item_ambiente_md_9",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/moonlit_medieval_mark.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/moonlit_medieval_mark/SM_moonlit_medieval_mark",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/muro_ruinas_placa.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/muro_ruinas_placa/SM_muro_ruinas_placa",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/planta_2.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/planta_2/SM_planta_2",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/planta_3.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/planta_3/SM_planta_3",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/planta_4.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/planta_4/SM_planta_4",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/planta_5.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/planta_5/SM_planta_5",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/quadro_de_missoes_medieval.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/quadro_de_missoes_medieval/SM_quadro_de_missoes_medieval",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/estruturas/rochas_grupo.glb": {
+   "unreal": "/Game/EclipseZero/Buildings/Estruturas/rochas_grupo/SM_rochas_grupo",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/natureza/arbusto.glb": {
+   "unreal": "/Game/EclipseZero/Environments/Nature/arbusto/SM_arbusto",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/natureza/arvore_seca.glb": {
+   "unreal": "/Game/EclipseZero/Environments/Nature/arvore_seca/SM_arvore_seca",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/natureza/betula.glb": {
+   "unreal": "/Game/EclipseZero/Environments/Nature/betula/SM_betula",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/natureza/carroca.glb": {
+   "unreal": "/Game/EclipseZero/Environments/Nature/carroca/SM_carroca",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/natureza/carvalho.glb": {
+   "unreal": "/Game/EclipseZero/Environments/Nature/carvalho/SM_carvalho",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/natureza/cerca.glb": {
+   "unreal": "/Game/EclipseZero/Environments/Nature/cerca/SM_cerca",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/natureza/cogumelos.glb": {
+   "unreal": "/Game/EclipseZero/Environments/Nature/cogumelos/SM_cogumelos",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/natureza/fardo_feno.glb": {
+   "unreal": "/Game/EclipseZero/Environments/Nature/fardo_feno/SM_fardo_feno",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/natureza/pedra_musgo.glb": {
+   "unreal": "/Game/EclipseZero/Environments/Nature/pedra_musgo/SM_pedra_musgo",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/natureza/pinheiro.glb": {
+   "unreal": "/Game/EclipseZero/Environments/Nature/pinheiro/SM_pinheiro",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/natureza/poco.glb": {
+   "unreal": "/Game/EclipseZero/Environments/Nature/poco/SM_poco",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/natureza/rochedo.glb": {
+   "unreal": "/Game/EclipseZero/Environments/Nature/rochedo/SM_rochedo",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/natureza/samambaia.glb": {
+   "unreal": "/Game/EclipseZero/Environments/Nature/samambaia/SM_samambaia",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/natureza/toco.glb": {
+   "unreal": "/Game/EclipseZero/Environments/Nature/toco/SM_toco",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/models/natureza/tronco_caido.glb": {
+   "unreal": "/Game/EclipseZero/Environments/Nature/tronco_caido/SM_tronco_caido",
+   "data": "2026-11-21",
+   "problema": ""
+  },
+  "assets/npcs/meshy/Bardo.glb": {
+   "unreal": "/Game/EclipseZero/NPCs/Bardo/SM_Bardo",
+   "data": "2026-11-21",
+   "problema": "riggado: Data/Rigged/NPCs/Bardo_rig.glb → /Game/EclipseZero/NPCs/Bardo/Rig (poses sentado/deitado); locomoção do manequim UE5 (temporária)"
+  },
+  "assets/npcs/meshy/npc_camponesa.glb": {
+   "unreal": "/Game/EclipseZero/NPCs/npc_camponesa/SM_npc_camponesa",
+   "data": "2026-11-21",
+   "problema": "riggado: Data/Rigged/NPCs/npc_camponesa_rig.glb → /Game/EclipseZero/NPCs/npc_camponesa/Rig (poses sentado/deitado); locomoção do manequim UE5 (temporária)"
+  },
+  "assets/npcs/meshy/npc_comerciante.glb": {
+   "unreal": "/Game/EclipseZero/NPCs/npc_comerciante/SM_npc_comerciante",
+   "data": "2026-11-21",
+   "problema": "riggado: Data/Rigged/NPCs/npc_comerciante_rig.glb → /Game/EclipseZero/NPCs/npc_comerciante/Rig (poses sentado/deitado); locomoção do manequim UE5 (temporária)"
+  },
+  "assets/npcs/meshy/npc_ferreiro.glb": {
+   "unreal": "/Game/EclipseZero/NPCs/npc_ferreiro/SM_npc_ferreiro",
+   "data": "2026-11-21",
+   "problema": "riggado: Data/Rigged/NPCs/npc_ferreiro_rig.glb → /Game/EclipseZero/NPCs/npc_ferreiro/Rig (poses sentado/deitado); locomoção do manequim UE5 (temporária)"
+  },
+  "assets/npcs/meshy/npc_guarda.glb": {
+   "unreal": "/Game/EclipseZero/NPCs/npc_guarda/SM_npc_guarda",
+   "data": "2026-11-21",
+   "problema": "riggado: Data/Rigged/NPCs/npc_guarda_rig.glb → /Game/EclipseZero/NPCs/npc_guarda/Rig (poses sentado/deitado); locomoção do manequim UE5 (temporária)"
+  },
+  "assets/npcs/meshy/npc_hacker.glb": {
+   "unreal": "/Game/EclipseZero/NPCs/npc_hacker/SM_npc_hacker",
+   "data": "2026-11-21",
+   "problema": "riggado: Data/Rigged/NPCs/npc_hacker_rig.glb → /Game/EclipseZero/NPCs/npc_hacker/Rig (poses sentado/deitado); locomoção do manequim UE5 (temporária)"
+  },
+  "assets/npcs/meshy/npc_operario.glb": {
+   "unreal": "/Game/EclipseZero/NPCs/npc_operario/SM_npc_operario",
+   "data": "2026-11-21",
+   "problema": "riggado: Data/Rigged/NPCs/npc_operario_rig.glb → /Game/EclipseZero/NPCs/npc_operario/Rig (poses sentado/deitado); locomoção do manequim UE5 (temporária)"
+  }
+ },
+ "problemas_por_categoria": {
+  "Armadura de herói": "GLB sem esqueleto (personagem inteiro vestido): precisa de rigging como os heróis",
+  "Criação de personagem": "peças sem esqueleto, encaixe por perfis anatômicos no original: precisa de um sistema de encaixe próprio",
+  "NPC": "GLB sem esqueleto (Draco em 6): precisa de rigging",
+  "Cabelo": "malhas muito pesadas (1,25 GB em 12 arquivos): reduzir no Blender antes de importar"
+ }
+}

@@ -1,0 +1,49 @@
+arquivos: 3273
+Arma (cenário/loja) · modelo {'arquivos': 1, 'bytes': 248092, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Arma · imagem {'arquivos': 11, 'bytes': 4016551, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Arma · modelo {'arquivos': 11, 'bytes': 141539548, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Armadura de herói · imagem {'arquivos': 36, 'bytes': 4192337, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Armadura de herói · modelo {'arquivos': 36, 'bytes': 504432020, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Armadura extra · modelo {'arquivos': 32, 'bytes': 34596895, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Baú · imagem {'arquivos': 5, 'bytes': 1887011, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Baú · modelo {'arquivos': 5, 'bytes': 123576336, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Cabelo · modelo {'arquivos': 12, 'bytes': 1254728116, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Captura · imagem {'arquivos': 50, 'bytes': 53880795, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Cenário · modelo {'arquivos': 12, 'bytes': 4380748, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Construção · imagem {'arquivos': 171, 'bytes': 28899223, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Construção · modelo {'arquivos': 348, 'bytes': 1871510560, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 51}
+Criatura (protótipo) · fonte_blender {'arquivos': 5, 'bytes': 30225594, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Criatura (protótipo) · imagem {'arquivos': 7, 'bytes': 1005629, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Criatura (protótipo) · modelo {'arquivos': 7, 'bytes': 32142648, 'lfs_ausentes': 0, 'com_esqueleto': 7, 'com_animacao': 7, 'draco': 0}
+Criatura · fonte_blender {'arquivos': 16, 'bytes': 278809400, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Criatura · imagem {'arquivos': 30, 'bytes': 8812251, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Criatura · modelo {'arquivos': 36, 'bytes': 539530556, 'lfs_ausentes': 0, 'com_esqueleto': 25, 'com_animacao': 24, 'draco': 0}
+Criação de personagem · fonte_blender {'arquivos': 1, 'bytes': 5047552, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Criação de personagem · imagem {'arquivos': 229, 'bytes': 26263170, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Criação de personagem · modelo {'arquivos': 227, 'bytes': 3243736552, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 103}
+Derivado (retopologia) · modelo {'arquivos': 28, 'bytes': 142678624, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Documentação · imagem {'arquivos': 1, 'bytes': 1378342, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Dublagem · audio {'arquivos': 1211, 'bytes': 66312368, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Efeito sonoro · audio {'arquivos': 74, 'bytes': 1538484, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Extra · modelo {'arquivos': 18, 'bytes': 1599575052, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Fonte (Blender) · fonte_blender {'arquivos': 1, 'bytes': 88710092, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+GM (a classificar) · imagem {'arquivos': 4, 'bytes': 4839394, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+GM (a classificar) · modelo {'arquivos': 5, 'bytes': 213543296, 'lfs_ausentes': 0, 'com_esqueleto': 2, 'com_animacao': 2, 'draco': 0}
+Herói · modelo {'arquivos': 5, 'bytes': 59339700, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+História (arte) · imagem {'arquivos': 4, 'bytes': 7782896, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Inimigo · fonte_blender {'arquivos': 1, 'bytes': 26009834, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Inimigo · imagem {'arquivos': 3, 'bytes': 666877, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Inimigo · modelo {'arquivos': 14, 'bytes': 435860216, 'lfs_ausentes': 0, 'com_esqueleto': 3, 'com_animacao': 3, 'draco': 0}
+Interface · imagem {'arquivos': 64, 'bytes': 11575635, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Música · audio {'arquivos': 16, 'bytes': 44913735, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+NPC · imagem {'arquivos': 8, 'bytes': 2662927, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+NPC · modelo {'arquivos': 8, 'bytes': 106661716, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 6}
+Outro · imagem {'arquivos': 13, 'bytes': 1719143, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Outro · modelo {'arquivos': 2, 'bytes': 32506872, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Prévia · imagem {'arquivos': 134, 'bytes': 16778770, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Referência · imagem {'arquivos': 24, 'bytes': 17864942, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Textura HD · imagem {'arquivos': 315, 'bytes': 251588392, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Utensílio · modelo {'arquivos': 4, 'bytes': 675596, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Vegetação · imagem {'arquivos': 6, 'bytes': 3555680, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+Vegetação · modelo {'arquivos': 22, 'bytes': 426202848, 'lfs_ausentes': 0, 'com_esqueleto': 0, 'com_animacao': 0, 'draco': 0}
+exit=0

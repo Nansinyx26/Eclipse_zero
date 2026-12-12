@@ -1,0 +1,37 @@
+"""Remove proxies de paisagem órfãos ou de paisagens antigas no mapa aberto (roda no editor):
+    python -I Tools/UnrealRemote/ez_remote.py Tools/Mundo/limpar_paisagens.py [apagar]
+Carrega todos os atores do World Partition e agrupa os proxies pela paisagem dona (get_landscape_actor);
+mantém só os da 'Paisagem_8k' (os sem dono são de paisagens apagadas). Sem 'apagar' só lista. Imprime LIMPAR {json}.
+"""
+import json
+import sys
+
+import unreal
+
+EAS = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
+WPL = unreal.WorldPartitionBlueprintLibrary
+guids = [d.guid for d in WPL.get_actor_descs()]
+if guids:
+    WPL.load_actors(guids)
+ps = [a for a in EAS.get_all_level_actors() if isinstance(a, unreal.LandscapeProxy)]
+
+
+def dono(a):
+    if isinstance(a, unreal.Landscape):
+        return a.get_actor_label()
+    la = a.get_landscape_actor()
+    return la.get_actor_label() if la else 'NENHUM'
+
+
+grupos = {}
+for a in ps:
+    grupos.setdefault(dono(a), []).append(a)
+r = {'proxies': len(ps), 'grupos': {g: len(v) for g, v in grupos.items()}, 'manter': 'Paisagem_8k'}
+if 'apagar' in sys.argv[1:] and 'Paisagem_8k' in grupos:
+    fora = [a for a in ps if dono(a) != 'Paisagem_8k']
+    for a in fora:
+        EAS.destroy_actor(a)
+    r['apagados'] = len(fora)
+    unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).save_current_level()
+    unreal.EditorLoadingAndSavingUtils.save_dirty_packages(True, True)
+print('LIMPAR ' + json.dumps(r, ensure_ascii=False))

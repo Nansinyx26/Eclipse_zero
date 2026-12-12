@@ -1,0 +1,139 @@
+{
+ "_doc": "Gerado por gerar_encaixes.py: não edite à mão.",
+ "corpo": "Data/MetaHuman/Kael/SKM_Kael_Corpo_v2.fbx",
+ "saida": "Data/ArmorPipeline/Guerreiro/",
+ "prefixo": "Guerreiro",
+ "previa": "Saved/ArmorPipeline/Carmesin/guerreiro/",
+ "previa_reduzir": 0.03,
+ "camera": {
+  "centro": [
+   0,
+   0,
+   0.98
+  ],
+  "escala": 2.15
+ },
+ "pecas": {
+  "calca": {
+   "z": [
+    0.07,
+    1.1
+   ],
+   "xy": [
+    0,
+    -0.01
+   ],
+   "sx": 1.0,
+   "sy": 1.0,
+   "arquivo": "SourceArt/Armor/Raw/Carmesin/guerreiro/calca.glb",
+   "slug": "calca"
+  },
+  "botas": {
+   "metade": "x+",
+   "auto_pe": true,
+   "z": [
+    -0.03,
+    0.52
+   ],
+   "xy": [
+    0.143,
+    -0.06
+   ],
+   "espelhar": true,
+   "camadas_abaixo": [
+    "calca"
+   ],
+   "arquivo": "SourceArt/Armor/Raw/Carmesin/guerreiro/botas.glb",
+   "slug": "botas"
+  },
+  "peitoral": {
+   "larg": 0.8,
+   "topo": 1.66,
+   "xy": [
+    0,
+    -0.01
+   ],
+   "camadas_abaixo": [
+    "calca"
+   ],
+   "arquivo": "SourceArt/Armor/Raw/Carmesin/guerreiro/peitoral.glb",
+   "slug": "peitoral"
+  },
+  "luvas": {
+   "metade": "x+",
+   "seg": [
+    "hand_l",
+    "middle_03_l:ponta"
+   ],
+   "estender": [
+    0.12,
+    0.005
+   ],
+   "rolo": 0,
+   "esc": 1.05,
+   "sx": 1.2,
+   "sy": 1.2,
+   "pose": {
+    "maos": [
+     "l",
+     "r"
+    ]
+   },
+   "espelhar": true,
+   "arquivo": "SourceArt/Armor/Raw/Carmesin/guerreiro/luvas.glb",
+   "slug": "luvas"
+  },
+  "capa": {
+   "z": [
+    0.3,
+    1.62
+   ],
+   "xy": [
+    0,
+    0.14
+   ],
+   "juntar_ossos": {
+    "thigh": "pelvis",
+    "calf": "pelvis",
+    "foot": "pelvis",
+    "ball": "pelvis",
+    "upperarm": "clavicle",
+    "lowerarm": "clavicle",
+    "hand": "clavicle"
+   },
+   "camadas_abaixo": [
+    "peitoral"
+   ],
+   "arquivo": "SourceArt/Armor/Raw/Carmesin/guerreiro/capa.glb",
+   "slug": "capa"
+  },
+  "amuleto": {
+   "z": [
+    1.16,
+    1.56
+   ],
+   "xy": [
+    0,
+    -0.15
+   ],
+   "camadas_abaixo": [
+    "peitoral"
+   ],
+   "arquivo": "SourceArt/Armor/Raw/Carmesin/guerreiro/amuleto.glb",
+   "slug": "amuleto"
+  },
+  "capuz": {
+   "z": [
+    1.42,
+    1.98
+   ],
+   "xy": [
+    0,
+    0.0
+   ],
+   "osso_unico": "head",
+   "arquivo": "SourceArt/Armor/Raw/Carmesin/guerreiro/capuz.glb",
+   "slug": "capuz"
+  }
+ }
+}
