@@ -8,7 +8,7 @@ Etiquetas: `[VERIFICADO]` (visto, com caminho), `[INFERIDO]`, `[NÃO ENCONTRADO]
   - `main` tem o commit de base: código, configs, scripts e docs.
   - A branch `feature/eclipse-zero-expansao-mundo` tem só este relatório e as evidências.
   - Ficam fora do Git: `Content/`, o plugin VolumetricSuperStorm, `Data/` e `SourceArt/` (ver `.gitignore`).
-  - Ainda **sem push**: o repositório é público e espera aprovação.
+  - **Enviado em 2026-12-12** com a aprovação do usuário. O LFS foi conferido: os PNGs no GitHub têm o mesmo tamanho dos locais.
 - Projeto **C++** (módulo único `EclipseZero`, 54 `.cpp`). O jogo abre o `L_Eclipse_Mundo` (2 km). Já existe o `L_Eclipse_Mundo_8k` (8,128 km de lado, World Partition), com relevo, rios e flora, mas **sem as cidades**.
 - **Conflitos com o prompt:**
   - nível máximo fixo em **100** no código, contra cidades até o Lv 150;
