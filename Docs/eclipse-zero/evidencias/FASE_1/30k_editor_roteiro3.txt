@@ -1,0 +1,27 @@
+== 23:10:41 00_sujos: Saved/sujos.py
+   (commit livre: 24 GB)
+SUJOS [] []
+
+== 23:10:43 00_pie: Tools/Testes/pie.py estado
+   (commit livre: 24 GB)
+PIE_ESTADO False
+
+== 23:10:45 00_abrir: Tools/Mundo/abrir_mapa_perfil.py mundo=30k
+   (commit livre: 24 GB)
+ABRIR {"mapa": "/Game/EclipseZero/Maps/L_Eclipse_Mundo_30k", "antes": "/Game/EclipseZero/Maps/L_Eclipse_Mundo", "agora": "/Game/EclipseZero/Maps/L_Eclipse_Mundo_30k", "abriu": true}
+
+-- 01_criar: pulado (DESDE=07)
+-- 02_limpar: pulado (DESDE=07)
+-- 03_agua: pulado (DESDE=07)
+-- 04_inicio: pulado (DESDE=07)
+-- 05_clima: pulado (DESDE=07)
+-- 06_flora: pulado (DESDE=07)
+== 23:10:59 07_fauna: Tools/Mundo/povoar_fauna8k.py mundo=30k
+   (commit livre: 23 GB)
+C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Tools/Mundo/povoar_fauna8k.py:70: DeprecationWarning: TraceTypeQuery: Enum entry 'TraceTypeQuery.TRACE_TYPE_QUERY1' is deprecated: Use 'TraceTypeQuery.ECC_VISIBILITY'
+  unreal.TraceTypeQuery.TRACE_TYPE_QUERY1, True, [], unreal.DrawDebugTrace.NONE, True)
+FAUNA8K {"animais": 3089, "grupos": {"cao_neve": 49, "cabra": 531, "cavalo": 270, "ovelha": 977, "galinha": 699, "beagle": 158, "lobo_cinzento": 249, "raposa": 156}, "erros": [], "salvo": {"salvos": 0, "ok": true, "fora": 0}}
+
+== 23:14:17 08_streaming: Tools/Mundo/streaming.py 1536
+   (commit livre: 1 GB)
+!! só 1 GB de folga de memória (mínimo 6): reinicie o editor antes de continuar

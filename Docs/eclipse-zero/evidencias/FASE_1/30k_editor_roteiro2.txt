@@ -1,0 +1,32 @@
+== 23:03:46 00_sujos: Saved/sujos.py
+   (commit livre: 24 GB)
+SUJOS [] []
+
+== 23:03:48 00_pie: Tools/Testes/pie.py estado
+   (commit livre: 23 GB)
+PIE_ESTADO False
+
+== 23:03:50 00_abrir: Tools/Mundo/abrir_mapa_perfil.py mundo=30k
+   (commit livre: 23 GB)
+ABRIR {"mapa": "/Game/EclipseZero/Maps/L_Eclipse_Mundo_30k", "antes": "/Game/EclipseZero/Maps/L_Eclipse_Mundo", "agora": "/Game/EclipseZero/Maps/L_Eclipse_Mundo_30k", "abriu": true}
+
+-- 01_criar: pulado (DESDE=04)
+-- 02_limpar: pulado (DESDE=04)
+-- 03_agua: pulado (DESDE=04)
+== 23:04:05 04_inicio: Tools/Mundo/inicio_mundo8k.py carmesin mundo=30k
+   (commit livre: 22 GB)
+C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Tools/Mundo/inicio_mundo8k.py:26: DeprecationWarning: TraceTypeQuery: Enum entry 'TraceTypeQuery.TRACE_TYPE_QUERY1' is deprecated: Use 'TraceTypeQuery.ECC_VISIBILITY'
+  unreal.TraceTypeQuery.TRACE_TYPE_QUERY1, True, [], unreal.DrawDebugTrace.NONE, True)
+INICIO8K {"salvo": {"salvos": 0, "ok": true, "fora": 0}, "regiao": "carmesin", "pos_m": [305.3, -1730.2, 79.8]}
+
+== 23:04:10 05_clima: Tools/Clima/regioes_clima.py mundo=30k
+   (commit livre: 19 GB)
+REGIOES_CLIMA {"mapa": "/Game/EclipseZero/Maps/L_Eclipse_Mundo_30k", "regioes": {"carmesin": {"clima": "campo", "raio_m": 2624, "centro_m": [305, -1730]}, "nexus": {"clima": "campo", "raio_m": 1531, "centro_m": [-5123, -3244]}, "velmora": {"clima": "floresta", "raio_m": 5831, "centro_m": [-5477, 2341]}, "asterion": {"clima": "neve", "raio_m": 2733, "centro_m": [-3012, -5237]}, "seraph": {"clima": "deserto", "raio_m": 2733, "centro_m": [3783, 3867]}, "lagoa": {"clima": "costa", "raio_m": 2733, "centro_m": [-11282, 1737]}, "obsidiano": {"clima": "sombrio", "raio_m": 2733, "centro_m": [6157, -4868]}, "metropole": {"clima": "campo", "raio_m": 1312, "centro_m": [-10337, 4253]}, "ruinas": {"clima": "sombrio", "raio_m": 1312, "centro_m": [6327, -967]}, "nexuszero": {"clima": "sombrio", "raio_m": 1312, "centro_m": [9465, -2748]}, "cidademorta": {"clima": "devastado", "raio_m": 2733, "centro_m": [11161, 1408]}, "aurora": {"clima": "campo", "raio_m": 2378, "centro_m": [-10369, -3583]}}, "erros": [], "removidos": 0, "salvo": {"salvos": 0, "ok": true, "fora": 0}}
+
+== 23:04:12 06_flora: Tools/Mundo/povoar_flora8k.py mundo=30k
+   (commit livre: 18 GB)
+FLORA8K {"blocos": 3781, "instancias": 637889, "erros": [], "salvo": {"salvos": 0, "ok": true, "fora": 0}}
+
+== 23:08:35 07_fauna: Tools/Mundo/povoar_fauna8k.py mundo=30k
+   (commit livre: 2 GB)
+!! só 2 GB de folga de memória (mínimo 6): reinicie o editor antes de continuar

@@ -1,0 +1,9 @@
+== menu menu_continuar  2026-12-12 23:28  args: -EZContinue
+ABORTADO: RAM livre 457 MB
+RAM livre mínima do PC: 457 MB
+[2026.12.13-02.27.29:894][  0]LogEclipseZero: EZ_AUTOTESTE menu: continuar
+[2026.12.13-02.27.29:895][  0]LogEclipseZero: Menu: entrando no mundo com kael (continuar).
+[2026.12.13-02.27.29:896][  0]LogLoad: Took 0.282082 seconds to LoadMap(/Game/EclipseZero/Maps/L_MenuPrincipal)
+[2026.12.13-02.27.55:026][  0]LogLoad: Took 23.491837 seconds to LoadMap(/Game/EclipseZero/Maps/L_Eclipse_Mundo_30k)
+[2026.12.13-02.27.55:035][  0]LogEclipseZero: Salvamento do mapa L_Eclipse_Mundo carregado em L_Eclipse_Mundo_30k: posição mantida no início.
+total avisos: 35  total erros: 59

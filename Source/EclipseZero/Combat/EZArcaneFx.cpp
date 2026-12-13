@@ -10,8 +10,9 @@
 
 namespace
 {
-	const TCHAR* RunesMat = TEXT("/Game/EclipseZero/VFX/Portais/M_EZ_PortalRunas.M_EZ_PortalRunas");
-	const TCHAR* RingMat = TEXT("/Game/EclipseZero/VFX/Portais/M_EZ_AnelLuz.M_EZ_AnelLuz");
+	// nomes próprios: EZPowerFx.cpp e EZLightColumn.cpp têm RunesMat/RingMat no mesmo bloco unity (BUGS 2026-12-12)
+	const TCHAR* ArcaneRunesMat = TEXT("/Game/EclipseZero/VFX/Portais/M_EZ_PortalRunas.M_EZ_PortalRunas");
+	const TCHAR* ArcaneRingMat = TEXT("/Game/EclipseZero/VFX/Portais/M_EZ_AnelLuz.M_EZ_AnelLuz");
 	const TCHAR* SphereMat = TEXT("/Game/EclipseZero/VFX/Poderes/M_EZ_EsferaArcana.M_EZ_EsferaArcana");
 }
 
@@ -62,7 +63,7 @@ void AEZArcaneFx::Init(EEZArcaneFxKind InKind, float InRadius, float InDuration,
 	Charge = InCharge;
 	const bool bSphere = Kind == EEZArcaneFxKind::Implode || Kind == EEZArcaneFxKind::Explode;
 	Mesh->SetStaticMesh(LoadObject<UStaticMesh>(nullptr, bSphere ? TEXT("/Engine/BasicShapes/Sphere.Sphere") : TEXT("/Engine/BasicShapes/Plane.Plane")));
-	const TCHAR* MatPath = Kind == EEZArcaneFxKind::Circle ? RunesMat : (Kind == EEZArcaneFxKind::Shock ? RingMat : SphereMat);
+	const TCHAR* MatPath = Kind == EEZArcaneFxKind::Circle ? ArcaneRunesMat : (Kind == EEZArcaneFxKind::Shock ? ArcaneRingMat : SphereMat);
 	if (UMaterialInterface* M = LoadObject<UMaterialInterface>(nullptr, MatPath))
 	{
 		Dyn = Mesh->CreateDynamicMaterialInstance(0, M);

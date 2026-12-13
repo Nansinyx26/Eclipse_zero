@@ -1,0 +1,75 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" EclipseZeroEditor Win64 Development -Project=C:/EclipseZero/EclipseZero_Unreal/EclipseZero/EclipseZero.uproject -WaitMutex -NoHotReloadFromIDE
+Log file: %LOCALAPPDATA%\UnrealBuildTool\Log.txt
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+Using 'git status' to determine working set for adaptive non-unity build (C:\EclipseZero\EclipseZero_Unreal\EclipseZero).
+UbaServer - Listening on 0.0.0.0:1345
+Invalidating makefile for EclipseZeroEditor (source directory added)
+Available x64 toolchains (1):
+ * C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025
+    (Family=14.52.37025, FamilyRank=2, Version=14.52.37029, HostArchitecture=x64, ReleaseChannel=Latest, Architecture=x64)
+Visual Studio compiler version 14.52.37029 is newer than latest preferred version 14.50.35717. Please use caution as this compiler has not been heavily tested
+Plugin 'MetaHumanGenerator' depends on plugin 'StructUtils' which was deprecated in 5.5 and will soon be removed. Please update your dependencies.
+Project 'EclipseZeroEditor' depends on plugin 'StructUtils' which was deprecated in 5.5 and will soon be removed. Please update your dependencies.
+C:\EclipseZero\EclipseZero_Unreal\EclipseZero\EclipseZero.uproject does not list plugin 'HairStrands' as a dependency, but module 'EclipseZero' depends on 'HairStrandsCore'.
+UHT compiled-in object format Default
+UHT processed EclipseZeroEditor in 11.6672213 seconds (3 generated files written)
+Building EclipseZeroEditor...
+===== Toolchain Information =====
+Using ISPC compiler (C:\Program Files\Epic Games\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.52.37029 toolchain (C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+Warning: Visual Studio compiler 14.52.37029 is not a preferred version
+[Adaptive Build] Excluded from EclipseZero unity file: EZSaveSubsystem.cpp, EZMainMenuWidget.cpp, EZWorldExpansionSettings.cpp
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 17 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 31.91 GB physical, 22.35 GB/56.03 GB committed
+  UBA Storage capacity 40 GB
+[1/17] Compile [x64] EZWorldExpansionSettings.cpp
+[2/17] Compile [x64] EZSaveSubsystem.cpp
+[3/17] Compile [x64] Module.VolumetricSuperStormShaders.cpp
+[4/17] Link [x64] UnrealEditor-VolumetricSuperStormShaders.lib
+   Criando biblioteca C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Plugins/Volumetr9070bee88284V1/Intermediate/Build/Win64/x64/UnrealEditor/Development/VolumetricSuperStormShaders/UnrealEditor-VolumetricSuperStormShaders.lib e objeto C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Plugins/Volumetr9070bee88284V1/Intermediate/Build/Win64/x64/UnrealEditor/Development/VolumetricSuperStormShaders/UnrealEditor-VolumetricSuperStormShaders.exp
+[5/17] Compile [x64] EZMainMenuWidget.cpp
+[6/17] Link [x64] UnrealEditor-VolumetricSuperStormShaders.dll
+[7/17] Compile [x64] Module.VolumetricSuperStormRuntime.cpp
+[8/17] Link [x64] UnrealEditor-VolumetricSuperStormRuntime.lib
+   Criando biblioteca C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Plugins/Volumetr9070bee88284V1/Intermediate/Build/Win64/x64/UnrealEditor/Development/VolumetricSuperStormRuntime/UnrealEditor-VolumetricSuperStormRuntime.lib e objeto C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Plugins/Volumetr9070bee88284V1/Intermediate/Build/Win64/x64/UnrealEditor/Development/VolumetricSuperStormRuntime/UnrealEditor-VolumetricSuperStormRuntime.exp
+[9/17] Link [x64] UnrealEditor-VolumetricSuperStormRuntime.dll
+[10/17] Compile [x64] Module.VolumetricSuperStormEditor.cpp
+[11/17] Link [x64] UnrealEditor-VolumetricSuperStormEditor.lib
+   Criando biblioteca C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Plugins/Volumetr9070bee88284V1/Intermediate/Build/Win64/x64/UnrealEditor/Development/VolumetricSuperStormEditor/UnrealEditor-VolumetricSuperStormEditor.lib e objeto C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Plugins/Volumetr9070bee88284V1/Intermediate/Build/Win64/x64/UnrealEditor/Development/VolumetricSuperStormEditor/UnrealEditor-VolumetricSuperStormEditor.exp
+[12/17] Link [x64] UnrealEditor-VolumetricSuperStormEditor.dll
+[13/17] Compile [x64] Module.EclipseZero.2.cpp
+C:\EclipseZero\EclipseZero_Unreal\EclipseZero\Source\EclipseZero\Combat\EZPowerFx.cpp(24,15): error C2374: '`anonymous-namespace'::RunesMat': redefini‡Æo; v rias inicializa‡äes
+	const TCHAR* RunesMat = TEXT("/Game/EclipseZero/VFX/Portais/M_EZ_PortalRunas.M_EZ_PortalRunas");
+	             ^
+C:\EclipseZero\EclipseZero_Unreal\EclipseZero\Source\EclipseZero\Combat\EZArcaneFx.cpp(13,15): note: consulte a declara‡Æo de '`anonymous-namespace'::RunesMat'
+	const TCHAR* RunesMat = TEXT("/Game/EclipseZero/VFX/Portais/M_EZ_PortalRunas.M_EZ_PortalRunas");
+	             ^
+C:\EclipseZero\EclipseZero_Unreal\EclipseZero\Source\EclipseZero\Combat\EZPowerFx.cpp(24,15): error C2086: 'const TCHAR *`anonymous-namespace'::RunesMat': redefini‡Æo
+	const TCHAR* RunesMat = TEXT("/Game/EclipseZero/VFX/Portais/M_EZ_PortalRunas.M_EZ_PortalRunas");
+	             ^
+C:\EclipseZero\EclipseZero_Unreal\EclipseZero\Source\EclipseZero\Combat\EZArcaneFx.cpp(13,15): note: consulte a declara‡Æo de '`anonymous-namespace'::RunesMat'
+	const TCHAR* RunesMat = TEXT("/Game/EclipseZero/VFX/Portais/M_EZ_PortalRunas.M_EZ_PortalRunas");
+	             ^
+C:\EclipseZero\EclipseZero_Unreal\EclipseZero\Source\EclipseZero\WorldSystem\EZLightColumn.cpp(13,15): error C2374: '`anonymous-namespace'::RingMat': redefini‡Æo; v rias inicializa‡äes
+	const TCHAR* RingMat = TEXT("/Game/EclipseZero/VFX/Portais/M_EZ_AnelLuz.M_EZ_AnelLuz");
+	             ^
+C:\EclipseZero\EclipseZero_Unreal\EclipseZero\Source\EclipseZero\Combat\EZArcaneFx.cpp(14,15): note: consulte a declara‡Æo de '`anonymous-namespace'::RingMat'
+	const TCHAR* RingMat = TEXT("/Game/EclipseZero/VFX/Portais/M_EZ_AnelLuz.M_EZ_AnelLuz");
+	             ^
+C:\EclipseZero\EclipseZero_Unreal\EclipseZero\Source\EclipseZero\WorldSystem\EZLightColumn.cpp(13,15): error C2086: 'const TCHAR *`anonymous-namespace'::RingMat': redefini‡Æo
+	const TCHAR* RingMat = TEXT("/Game/EclipseZero/VFX/Portais/M_EZ_AnelLuz.M_EZ_AnelLuz");
+	             ^
+C:\EclipseZero\EclipseZero_Unreal\EclipseZero\Source\EclipseZero\Combat\EZArcaneFx.cpp(14,15): note: consulte a declara‡Æo de '`anonymous-namespace'::RingMat'
+	const TCHAR* RingMat = TEXT("/Game/EclipseZero/VFX/Portais/M_EZ_AnelLuz.M_EZ_AnelLuz");
+	             ^
+[14/17] Compile [x64] Module.EclipseZero.1.cpp
+Total time in Unreal Build Accelerator local executor: 36.32 seconds
+
+Result: Failed (OtherCompilationError)
+Total execution time: 52.34 seconds
+Trace written to file %LOCALAPPDATA%\UnrealBuildTool\Trace.uba with size 14.6kb

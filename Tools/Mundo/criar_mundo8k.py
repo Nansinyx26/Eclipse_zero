@@ -12,6 +12,9 @@ import json
 import sys
 
 import unreal
+import sys as _sys_salvar
+_sys_salvar.path.insert(0, 'C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Tools/Mundo')
+from perfil_mundo import salvar_mapa  # noqa: E402  (salva só o mapa do perfil, nunca Save All)
 
 RAIZ = 'C:/EclipseZero/EclipseZero_Unreal/EclipseZero/'
 sys.path.insert(0, RAIZ + 'Tools/Mundo')
@@ -73,7 +76,7 @@ else:
         b = p.get_actor_bounds(False)
         r['limites_m'] = [round(b[1].x * 2 / 100), round(b[1].y * 2 / 100), round(b[1].z * 2 / 100)]
 LES.save_current_level()
-unreal.EditorLoadingAndSavingUtils.save_dirty_packages(True, True)
+r['salvo'] = salvar_mapa(P)
 r['proxies'] = len([a for a in EAS.get_all_level_actors() if isinstance(a, unreal.LandscapeStreamingProxy)])
 r['perfil'] = P['nome']
 print('MUNDO8K ' + json.dumps(r, ensure_ascii=False))

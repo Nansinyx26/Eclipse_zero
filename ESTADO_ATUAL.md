@@ -52,6 +52,38 @@
   Kael). Não parar o PIE delas; editar assets só com o editor livre.
 
 # Estado anterior · 2026-12-06
+- **2026-12-12, madrugada:**
+  - **Megascans:** as 21 superfícies baixadas em 2K para `/Game/Fab/Megascans/Surfaces` (lista em `Docs/sistemas/PACOTES_FAB.md`).
+## Fase 1 do prompt mestre: mundo de 30 km (2026-12-12, 23:40) — onde parou
+- **Pedido:** `pedidos/2026-12-12-fase1-mundo20k.md`. **Relatório:** `Docs/eclipse-zero/FASE_1_RELATORIO.md`.
+- **O jogo abre o `L_Eclipse_Mundo_30k`:** 29.972 m de lado, um terreno com quad de 4 m, 900 proxies, 637.889 plantas,
+  3.089 animais, streaming 252 m / 1.536 m e HLOD com 283 atores.
+  - Desliga com `bEnableWorldExpansion=False` (`Config/DefaultGame.ini`).
+  - O 20k (`L_Eclipse_Mundo_20k`) fica de reserva até o 30k ser aprovado.
+- **Testado no jogo standalone:** o menu → novo jogo abre o 30k (24,8 s), e o Continuar carrega o save do clássico sem
+  teleportar.
+- **Pendente:**
+  - FPS (N2): precisa de uma vaga com o editor FECHADO, porque o jogo no 30k usa mais de 11 GB. Comandos no relatório,
+    seção 5.
+  - Commit da fase.
+  - Aprovação da Fase 2.
+- **Roteiro:** `MUNDO=30k bash Tools/Mundo/fase1_mundo.sh dados|editor|hlod|build`.
+  - Para sozinho se a folga de memória cair abaixo de 6 GB.
+  - Retoma com `DESDE=NN`; foram 3 reinícios do editor na criação do 30k.
+- **Fila do editor:** devolvido às 23:25 ("ok céu" para local_4ff62a8a). O coordenador é local_f05817c4.
+
+    - Falta gravar em disco e limitar a 1024: `Tools/Fab/megascans_pos_importacao.py aplicar`, com o PIE desligado.
+    - Um vigia em segundo plano ia rodar isso quando o PIE de outra sessão desligasse; conferir com `verificar`.
+  - **MW Landscape Auto Material:** já estava instalado (`Content/MWLandscapeAutoMaterial`).
+  - **Git:**
+    - local, com LFS;
+    - `main` = base (commit 1468708);
+    - `feature/eclipse-zero-expansao-mundo` = relatório da Fase 0 (88b15cd);
+    - remoto `origin` público; os dois ramos foram enviados em 2026-12-12, com a aprovação do usuário.
+    - Credencial: o `gh` foi configurado só neste repositório (`credential.https://github.com.helper`).
+    - Não trocar de branch: as outras sessões usam a mesma pasta.
+  - Próximo: ligar as superfícies ao jogo (camadas do terreno com o Advanced/MW Auto Material, muros e telhados das
+    cidades), com o editor livre.
 
 ## Sessão 2026-12-11 (Kael: mãos + inventário) — onde parou
 - **Só a mão MetaHuman: FEITO.** As fotos no jogo (`Docs/Evidencias/Kael_Luvas/maos_camadas_folha.png`, `maos_antes_depois_*.png`)

@@ -1,0 +1,1 @@
+ABRIR {"mapa": "/Game/EclipseZero/Maps/L_Eclipse_Mundo_30k", "antes": "/Game/EclipseZero/Maps/L_Eclipse_Mundo", "agora": "/Game/EclipseZero/Maps/L_Eclipse_Mundo_30k", "abriu": true}

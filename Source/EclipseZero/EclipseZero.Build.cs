@@ -21,6 +21,9 @@ public class EclipseZero : ModuleRules
 			PrivateDependencyModuleNames.AddRange(new string[] { "UnrealEd" });
 			// Tecido nas peças de armadura (Armor/EZClothLibrary): criar roupa a partir da seção, mapas de peso
 			PrivateDependencyModuleNames.AddRange(new string[] { "ClothingSystemEditorInterface", "ClothingSystemRuntimeCommon", "ClothingSystemRuntimeInterface", "SkeletalMeshEditor", "ChaosCloth" });
+		// Fase 1 (2026-12-12): UEZWorldExpansionSettings (WorldExpansion/) herda de UDeveloperSettings
+		PrivateDependencyModuleNames.Add("DeveloperSettings");
+
 		}
 
 		// Uncomment if you are using Slate UI

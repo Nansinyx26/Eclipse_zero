@@ -7,6 +7,9 @@ import json
 import sys
 
 import unreal
+import sys as _sys_salvar
+_sys_salvar.path.insert(0, 'C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Tools/Mundo')
+from perfil_mundo import salvar_mapa  # noqa: E402  (salva só o mapa do perfil, nunca Save All)
 import sys as _sys_perfil
 _sys_perfil.path.insert(0, 'C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Tools/Mundo')
 from perfil_mundo import perfil as _perfil  # noqa: E402
@@ -42,4 +45,5 @@ if not next((a for a in EAS.get_all_level_actors() if a.get_actor_label() == 'Te
 cam = next(a for a in EAS.get_all_level_actors() if a.get_actor_label() == 'Teste_Camera')
 cam.set_editor_property('is_spatially_loaded', False)   # sempre carregada (World Partition), para o PIE achar
 unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).save_current_level()
-print('INICIO8K ' + json.dumps({'regiao': reg, 'pos_m': [round(x / 100, 1), round(y / 100, 1), round(z / 100, 1)]}))
+_salvo = salvar_mapa()
+print('INICIO8K ' + json.dumps({'salvo': _salvo, 'regiao': reg, 'pos_m': [round(x / 100, 1), round(y / 100, 1), round(z / 100, 1)]}))

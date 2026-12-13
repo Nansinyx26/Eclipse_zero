@@ -1228,3 +1228,69 @@ Tempo: ~40 s para 135 mil vértices, ~2 min para 365 mil.
 ### Fotos em silhueta
 - O sol do `L_Eclipse_Mundo` anda mesmo com `ez.celeste.velocidade 0` e chegou quase ao horizonte. Para foto, a câmera
   deve ficar do lado do sol, com o herói girado para ela (já está no teste do inventário).
+## 2026-12-12 · editor fechando no meio do trabalho, Fab e Git
+### O editor fechou duas vezes logo depois de chamadas do Fab
+- **Sintoma:** `Cmd: QUIT_EDITOR` 1 s depois de um `InstallFabListing` (05:51 UTC); às 20:04 do dia 11, logo depois de um
+  `SearchFabMyLibrary`.
+- **Causa:** em nenhum dos dois casos foi o Fab. Foi **outra sessão** fechando o editor para compilar C++:
+  - a outra sessão roda o `Saved/sujos.py` (imprime `SUJOS [] []`) e depois `quit_editor()`;
+  - o `UnrealBuildTool` estava compilando o `EZHeroCharacter.cpp` logo em seguida.
+- **Efeito:** o download em andamento se perde, e a importação ainda não salva também.
+- **Solução:** depois que o editor voltar, conferir o `LogFab` e repetir a instalação. O login persistiu entre as
+  reinicializações (o `SearchFabMyLibrary` funcionou sem um novo login).
+- **Situação:** contornado. Quem for fechar o editor deve olhar o `SUJOS`: pacotes de `/Game/Fab` sujos indicam uma
+  importação do Fab que ainda não foi salva.
+
+### Importação do Fab não grava em disco
+- **Sintoma:** depois de 21 importações concluídas (`Fab workflow completed`), não havia nada em `Content/Fab/Megascans`.
+- **Causa:** o Fab importa para a memória do editor; os pacotes ficam sujos até alguém salvar.
+- **Solução:** `Tools/Fab/megascans_pos_importacao.py aplicar` salva só os pacotes sujos de `/Game/Fab`, com o PIE
+  desligado.
+
+### Git: repositório remoto público
+- O `github.com/Nansinyx26/Eclipse_zero` é **público**: o conteúdo do Fab/Marketplace (licença sem redistribuição) e o
+  plugin VolumetricSuperStorm ficaram fora pelo `.gitignore`. O LFS gratuito do GitHub dá ~10 GiB.
+
+## 2026-12-12 · compilação: colisão no unity build e fechar o editor sem diálogo (Fase 1)
+- **Erro:** `Build.bat EclipseZeroEditor` falhou com C2374/C2086 (redefinição) em `Combat/EZPowerFx.cpp(24)`
+  (`RunesMat`) e `WorldSystem/EZLightColumn.cpp(13)` (`RingMat`). Log: `Docs/eclipse-zero/evidencias/FASE_1/build_unity_falhou.txt`.
+- **Causa:** `Combat/EZArcaneFx.cpp` define `RunesMat` e `RingMat` em `namespace {}`, assim como `EZPowerFx.cpp` e
+  `EZLightColumn.cpp`. No unity build, os 3 caem no mesmo bloco (`Module.EclipseZero.2.cpp`) e os nomes colidem.
+  O código é de 29/11 e compilava: o agrupamento muda conforme os arquivos crescem.
+  - `-DisableUnity`: o UBT 5.8 ignorou (só existe a pasta `UnrealEditor`, sem `NonUnity`). Log em
+    `evidencias/FASE_1/build_disableunity_ignorado.txt`.
+  - `-DisableAdaptiveUnity`: o mesmo erro. Então não é o Git.
+- **Correção (autorizada pelo usuário em 2026-12-12, apesar de `Combat/` ser protegido):** as constantes de
+  `EZArcaneFx.cpp` viraram `ArcaneRunesMat`/`ArcaneRingMat`. São 3 linhas, e o comportamento é o mesmo.
+- **Regra:** constantes em `namespace {}` precisam de nome único no módulo inteiro, porque o unity junta arquivos.
+- **Também aplicado** (sessão Kael, com escolha do usuário naquela sessão): `bUseUnity = false;` no
+  `EclipseZero.Build.cs`. Backup em `Saved/Backups/unity_build_2026-12-12/`. Sozinho, ele já evita a colisão.
+  - Custo: a compilação completa fica mais lenta, e pode aparecer `#include` que faltava e era "emprestado" do bloco.
+  - As duas correções são compatíveis e **ficam as duas**. A sessão Kael achou mais 4 pares de nomes internos
+    repetidos, todos em pastas protegidas, que quebrariam o unity do mesmo jeito:
+    - `EZ_PosicaoLocomocao`: `EZHeroCharacter.cpp:53` × `EZNpcCharacter.cpp:28`;
+    - `SomCarga`: `EZAbilityComponent.cpp:26` × `EZTravelSubsystem.cpp:31`;
+    - `ZoomDist`/`ZoomHeight`: `EZCreatorPreview.cpp:16-17` × `EZMetaHumanStudio.cpp:17-18`.
+    O `bUseUnity = false` evita todos sem tocar nesses arquivos.
+  - **Verificado (build da sessão Quixel, 2026-12-12 22:33):** `Result: Succeeded`, com `UnrealEditor-EclipseZero.dll` de 22:33.
+    Sem unity: cada `.cpp` virou o seu próprio `.obj` (64 no total, entre eles `EZArcaneFx`, `EZPowerFx` e `EZLightColumn`).
+    Os `Module.EclipseZero.N.cpp` são de antes (17:03). Nenhum include faltando.
+    - O 1º build com a mudança falhou só no link: `UEZWorldExpansionSettings` (Fase 1) herda de `UDeveloperSettings`.
+      Solução: `PrivateDependencyModuleNames.Add("DeveloperSettings")` no `EclipseZero.Build.cs`.
+- **Fechar o editor com pacotes vazios sujos:**
+  - Sobras do MetaHuman (`T_PreBakedGroom_*_LOD5to7`, sem nenhum objeto) não descarregam (`unload_packages` recusa
+    pacote modificado).
+  - `EditorAssetSubsystem.set_dirty_flag` exige um asset (`IsAsset()`, `EditorAssetSubsystem.cpp:1164`).
+  - `unreal.SystemLibrary.quit_editor()` (`QUIT_EDITOR` → `UUnrealEdEngine::CloseEditor` → `RequestEngineExit`) fecha
+    **sem** o diálogo de salvar e descarta o que estiver sujo: confira `Saved/sujos.py` antes.
+- **Git Bash:** com `MSYS_NO_PATHCONV=1`, `tasklist //FI ...` dá "argumento inválido". Para saber se o editor está aberto,
+  use `powershell (Get-Process UnrealEditor).Count`.
+- **Memória do editor depois de criar um mundo grande:**
+  - Ao criar o `L_Eclipse_Mundo_20k` (676 proxies, 278 mil plantas, 1.468 animais), o pico de RAM foi de ~19 GB.
+  - Horas depois, o editor tinha **54,5 GB reservados (commit)**, e o Windows só 0,6 GB de folga de 66 GB.
+  - Os atores carregados pelos scripts continuam na memória.
+  - Risco: o editor fecha sozinho por falta de memória no meio do trabalho de outra sessão. A sessão Prédios HD chegou
+    a 67,4 de 70 GB depois de 18 importações.
+  - Solução: reiniciar o editor (`Saved/sujos.py` vazio → `quit_editor()` → `Start-Process`) antes de trabalho pesado.
+  - O `Tools/Mundo/fase1_mundo.sh` agora para se a folga de commit cair abaixo de 6 GB
+    (`(Get-CimInstance Win32_OperatingSystem).FreeVirtualMemory`).

@@ -1,0 +1,8 @@
+== menu menu_novo  2026-12-12 23:27  args: -EZHero=kael
+mundo carregado 40 s depois de abrir o jogo (inclui o menu)
+RAM livre mínima do PC: 6274 MB
+[2026.12.13-02.25.58:210][  0]LogEclipseZero: EZ_AUTOTESTE menu: novo jogo com kael
+[2026.12.13-02.25.58:210][  0]LogEclipseZero: Menu: entrando no mundo com kael.
+[2026.12.13-02.25.58:211][  0]LogLoad: Took 0.251932 seconds to LoadMap(/Game/EclipseZero/Maps/L_MenuPrincipal)
+[2026.12.13-02.26.24:352][  0]LogLoad: Took 24.750858 seconds to LoadMap(/Game/EclipseZero/Maps/L_Eclipse_Mundo_30k)
+total avisos: 38  total erros: 129

@@ -1,0 +1,37 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" EclipseZeroEditor Win64 Development -Project=C:/EclipseZero/EclipseZero_Unreal/EclipseZero/EclipseZero.uproject -WaitMutex -NoHotReloadFromIDE
+Log file: %LOCALAPPDATA%\UnrealBuildTool\Log.txt
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+Using 'git status' to determine working set for adaptive non-unity build (C:\EclipseZero\EclipseZero_Unreal\EclipseZero).
+UbaServer - Listening on 0.0.0.0:1345
+Invalidating makefile for EclipseZeroEditor (EclipseZero.Build.cs modified)
+Available x64 toolchains (1):
+ * C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025
+    (Family=14.52.37025, FamilyRank=2, Version=14.52.37029, HostArchitecture=x64, ReleaseChannel=Latest, Architecture=x64)
+Visual Studio compiler version 14.52.37029 is newer than latest preferred version 14.50.35717. Please use caution as this compiler has not been heavily tested
+Plugin 'MetaHumanGenerator' depends on plugin 'StructUtils' which was deprecated in 5.5 and will soon be removed. Please update your dependencies.
+Project 'EclipseZeroEditor' depends on plugin 'StructUtils' which was deprecated in 5.5 and will soon be removed. Please update your dependencies.
+C:\EclipseZero\EclipseZero_Unreal\EclipseZero\EclipseZero.uproject does not list plugin 'HairStrands' as a dependency, but module 'EclipseZero' depends on 'HairStrandsCore'.
+UHT compiled-in object format Default
+Building EclipseZeroEditor...
+===== Toolchain Information =====
+Using ISPC compiler (C:\Program Files\Epic Games\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.52.37029 toolchain (C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+Warning: Visual Studio compiler 14.52.37029 is not a preferred version
+[Adaptive Build] Excluded from EclipseZero unity file: EZArcaneFx.cpp, EZSaveSubsystem.cpp, EZMainMenuWidget.cpp, EZWorldExpansionSettings.cpp
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 2 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 31.91 GB physical, 15.21 GB/53.91 GB committed
+  UBA Storage capacity 40 GB
+[1/2] Link [x64] UnrealEditor-EclipseZero.dll
+[2/2] WriteMetadata EclipseZeroEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 1.92 seconds
+Output binary: C:\Program Files\Epic Games\UE_5.8\Engine\Binaries\Win64\UnrealEditor.exe
+
+Result: Succeeded
+Total execution time: 8.02 seconds
+Trace written to file %LOCALAPPDATA%\UnrealBuildTool\Trace.uba with size 5.2kb

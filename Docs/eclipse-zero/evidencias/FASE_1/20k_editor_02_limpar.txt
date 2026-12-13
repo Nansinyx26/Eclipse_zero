@@ -1,0 +1,1 @@
+LIMPAR {"proxies": 677, "grupos": {"Paisagem_20k": 677}, "manter": "Paisagem_20k", "apagados": 0, "salvo": {"salvos": 0, "ok": true, "fora": 0}}

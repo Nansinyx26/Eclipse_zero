@@ -1,8 +1,8 @@
 """Fotos de conferência do mundo expandido (roda no editor, mapa L_Eclipse_Mundo_8k aberto):
-    python -I Tools/UnrealRemote/ez_remote.py Tools/Mundo/foto_mundo8k.py <prefixo> [vistas...]
+    python -I Tools/UnrealRemote/ez_remote.py Tools/Mundo/foto_mundo8k.py <prefixo> [vistas...] [mundo=20k]
 Vistas: 'cima' (ortográfica de cima, a ilha inteira), 'oblíqua' (sul -> norte, 35° para baixo), e pontos
 '<regiao>' (câmera a 260 m da região, olhando para ela). Carrega os atores do World Partition antes.
-Arquivos: Docs/Evidencias/Mundo8k/<prefixo>_<vista>.png. Imprime FOTO8K {json}.
+Arquivos: Docs/Evidencias/Mundo8k/<prefixo>_<vista>.png (Mundo20k com mundo=20k). Imprime FOTO8K {json}.
 """
 import json
 import math
@@ -12,13 +12,18 @@ import sys
 import unreal
 
 RAIZ = 'C:/EclipseZero/EclipseZero_Unreal/EclipseZero/'
-L = json.load(open(RAIZ + 'Data/Mundo8k/layout.json', encoding='utf-8'))
-prefixo = sys.argv[1]
-vistas = sys.argv[2:] or ['cima', 'obliqua']
+sys.path.insert(0, RAIZ + 'Tools/Mundo')
+from perfil_mundo import perfil, args_sem_perfil  # noqa: E402
+P = perfil()
+L = json.load(open(RAIZ + P['dados'] + '/layout.json', encoding='utf-8'))
+ESCALA = L['paisagem']['lado_m'] / 8128.0          # câmera oblíqua: medida no 8k, cresce com o mundo
+_args = args_sem_perfil()
+prefixo = _args[0]
+vistas = _args[1:] or ['cima', 'obliqua']
 UES = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
 EAS = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
 mundo = UES.get_editor_world()
-SAIDA = RAIZ + 'Docs/Evidencias/Mundo8k'
+SAIDA = RAIZ + 'Docs/Evidencias/' + P['dados'].split('/')[-1]
 os.makedirs(SAIDA, exist_ok=True)
 WPL = unreal.WorldPartitionBlueprintLibrary
 guids = [d.guid for d in WPL.get_actor_descs()]
@@ -34,13 +39,13 @@ for v in vistas:
         W = H = 1400
         sc.set_editor_property('projection_type', unreal.CameraProjectionMode.ORTHOGRAPHIC)
         sc.set_editor_property('ortho_width', L['paisagem']['lado_m'] * 100.0)
-        cam.set_actor_location(unreal.Vector(0, 0, 150000), False, False)
+        cam.set_actor_location(unreal.Vector(0, 0, 150000 * max(1.0, ESCALA)), False, False)
         cam.set_actor_rotation(unreal.Rotator(roll=0, pitch=-90, yaw=0), False)
     else:
         sc.set_editor_property('projection_type', unreal.CameraProjectionMode.PERSPECTIVE)
         sc.set_editor_property('fov_angle', 70.0)
         if v == 'obliqua':
-            cam.set_actor_location(unreal.Vector(0, 520000, 330000), False, False)
+            cam.set_actor_location(unreal.Vector(0, 520000 * ESCALA, 330000 * ESCALA), False, False)
             cam.set_actor_rotation(unreal.Rotator(roll=0, pitch=-35, yaw=-90), False)
         elif v in L['regioes']:
             A = L['regioes'][v]

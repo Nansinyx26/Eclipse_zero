@@ -1,0 +1,1 @@
+FOTO8K {"arquivos": ["C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Docs/Evidencias/Mundo30k/f1_cima.png", "C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Docs/Evidencias/Mundo30k/f1_obliqua.png", "C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Docs/Evidencias/Mundo30k/f1_carmesin.png", "C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Docs/Evidencias/Mundo30k/f1_velmora.png"]}

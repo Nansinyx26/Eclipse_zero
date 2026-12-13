@@ -1,0 +1,1 @@
+STREAMING {"hash": "WorldPartitionRuntimeHashSet", "particoes": [{"nome": "MainGrid", "classe": "RuntimePartitionLHGrid", "celula_cm": 25200, "alcance_cm": 153600}], "mapa": "L_Eclipse_Mundo_20k"}

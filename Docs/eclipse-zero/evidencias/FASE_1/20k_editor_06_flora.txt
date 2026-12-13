@@ -1,0 +1,1 @@
+FLORA8K {"blocos": 1758, "instancias": 278624, "erros": [], "salvo": {"salvos": 0, "ok": true, "fora": 0}}

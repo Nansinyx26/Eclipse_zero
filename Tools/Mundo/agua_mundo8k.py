@@ -12,6 +12,9 @@ import json
 import math
 
 import unreal
+import sys as _sys_salvar
+_sys_salvar.path.insert(0, 'C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Tools/Mundo')
+from perfil_mundo import salvar_mapa  # noqa: E402  (salva só o mapa do perfil, nunca Save All)
 import sys as _sys_perfil
 _sys_perfil.path.insert(0, 'C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Tools/Mundo')
 from perfil_mundo import perfil as _perfil  # noqa: E402
@@ -45,8 +48,8 @@ def corpo(classe, rotulo, pontos_cm, fechado):
     return a, sp
 
 
-# oceano: quadrado de 9 km em volta da paisagem de 8,1 km
-M = 450000.0
+# oceano: quadrado de 9 km em volta da paisagem de 8,1 km; nos mundos maiores (20k, 30k), 600 m além da borda
+M = 450000.0 if _perfil()['nome'] == '8k' else (L['paisagem']['lado_m'] / 2 + 600) * 100.0
 oceano, _ = corpo(unreal.WaterBodyOcean, 'Agua_Oceano',
                   [unreal.Vector(-M, -M, 0), unreal.Vector(M, -M, 0), unreal.Vector(M, M, 0), unreal.Vector(-M, M, 0)], True)
 r['oceano'] = oceano.get_actor_label()
@@ -83,5 +86,5 @@ except Exception as e:
     r['erros'].append('zona: ' + str(e)[:100])
 r['zonas'] = len(zonas)
 unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).save_current_level()
-unreal.EditorLoadingAndSavingUtils.save_dirty_packages(True, True)
+r['salvo'] = salvar_mapa()
 print('AGUA8K ' + json.dumps(r, ensure_ascii=False))

@@ -13,6 +13,9 @@ import random
 import sys
 
 import unreal
+import sys as _sys_salvar
+_sys_salvar.path.insert(0, 'C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Tools/Mundo')
+from perfil_mundo import salvar_mapa  # noqa: E402  (salva só o mapa do perfil, nunca Save All)
 import sys as _sys_perfil
 _sys_perfil.path.insert(0, 'C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Tools/Mundo')
 from perfil_mundo import perfil as _perfil  # noqa: E402
@@ -141,5 +144,5 @@ if 'limpar' not in sys.argv[1:]:
         if w.get('Neve', 0) > 0.3 and random.random() < 0.12:
             grupo(['cao_neve'], random.randint(1, 3), cx, cy, 1200, 5000)
     unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).save_current_level()
-    unreal.EditorLoadingAndSavingUtils.save_dirty_packages(True, True)
+    r['salvo'] = salvar_mapa()
 print('FAUNA8K ' + json.dumps(r, ensure_ascii=False))

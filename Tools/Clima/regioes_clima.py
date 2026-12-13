@@ -7,6 +7,9 @@ import json
 import sys
 
 import unreal
+import sys as _sys_salvar
+_sys_salvar.path.insert(0, 'C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Tools/Mundo')
+from perfil_mundo import salvar_mapa  # noqa: E402  (salva só o mapa do perfil, nunca Save All)
 
 RAIZ = 'C:/EclipseZero/EclipseZero_Unreal/EclipseZero/'
 sys.path.insert(0, RAIZ + 'Tools/Mundo')
@@ -41,5 +44,6 @@ for chave, reg in layout['regioes'].items():
     a.set_editor_property('is_spatially_loaded', False)
     a.set_folder_path('Clima')
     r['regioes'][chave] = {'clima': perfil_clima, 'raio_m': round(raio_m), 'centro_m': [round(cx), round(cy)]}
-unreal.EditorLoadingAndSavingUtils.save_dirty_packages(True, True)
+unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).save_current_level()
+r['salvo'] = salvar_mapa(P)
 print('REGIOES_CLIMA ' + json.dumps(r, ensure_ascii=False))

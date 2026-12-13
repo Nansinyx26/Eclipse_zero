@@ -1,0 +1,34 @@
+== 23:15:57 00_sujos: Saved/sujos.py
+   (commit livre: 23 GB)
+SUJOS [] []
+
+== 23:16:00 00_pie: Tools/Testes/pie.py estado
+   (commit livre: 24 GB)
+PIE_ESTADO False
+
+== 23:16:01 00_abrir: Tools/Mundo/abrir_mapa_perfil.py mundo=30k
+   (commit livre: 24 GB)
+ABRIR {"mapa": "/Game/EclipseZero/Maps/L_Eclipse_Mundo_30k", "antes": "/Game/EclipseZero/Maps/L_Eclipse_Mundo", "agora": "/Game/EclipseZero/Maps/L_Eclipse_Mundo_30k", "abriu": true}
+
+-- 01_criar: pulado (DESDE=08)
+-- 02_limpar: pulado (DESDE=08)
+-- 03_agua: pulado (DESDE=08)
+-- 04_inicio: pulado (DESDE=08)
+-- 05_clima: pulado (DESDE=08)
+-- 06_flora: pulado (DESDE=08)
+-- 07_fauna: pulado (DESDE=08)
+== 23:16:15 08_streaming: Tools/Mundo/streaming.py 1536
+   (commit livre: 23 GB)
+STREAMING {"hash": "WorldPartitionRuntimeHashSet", "particoes": [{"nome": "MainGrid", "classe": "RuntimePartitionLHGrid", "celula_cm": 25200, "alcance_cm": 153600}], "mapa": "L_Eclipse_Mundo_30k"}
+
+== 23:16:20 09_verificar: Tools/Mundo/verificar_mundo8k.py mundo=30k
+   (commit livre: 18 GB)
+do_m": 277.5, "tam_m": [3644, 2429]}, "seraph": {"chao_m": 38.6, "esperado_m": 31.1, "tam_m": [3644, 2429]}, "lagoa": {"chao_m": 48.8, "esperado_m": 49.0, "tam_m": [3644, 2429]}, "obsidiano": {"chao_m": 106.0, "esperado_m": 96.1, "tam_m": [3644, 2429]}, "metropole": {"chao_m": 30.0, "esperado_m": 30.1, "tam_m": [1749, 1749]}, "ruinas": {"chao_m": 94.0, "esperado_m": 94.0, "tam_m": [1749, 1749]}, "nexuszero": {"chao_m": 75.4, "esperado_m": 75.6, "tam_m": [1749, 1749]}, "cidademorta": {"chao_m": 70.5, "esperado_m": 70.6, "tam_m": [3644, 3644]}, "aurora": {"chao_m": 155.7, "esperado_m": 155.5, "tam_m": [3171, 1534]}}, "regioes_fora": ["asterion", "seraph", "obsidiano"], "continuidade": {"amostras": 1524, "saltos_maiores_6m_em_20m": 79}, "distancias_m": {"carmesin-aurora": 10834, "carmesin-lagoa": 12095, "carmesin-metropole": 12209, "carmesin-nexus": 5635, "carmesin-cidademorta": 11300, "carmesin-ruinas": 6070, "carmesin-nexuszero": 9216, "aurora-lagoa": 5398, "aurora-metropole": 7836, "aurora-nexus": 5257, "aurora-cidademorta": 22101, "aurora-ruinas": 16900, "aurora-nexuszero": 19852, "lagoa-metropole": 2687, "lagoa-nexus": 7922, "lagoa-cidademorta": 22446, "lagoa-ruinas": 17816, "lagoa-nexuszero": 21227, "metropole-nexus": 9131, "metropole-cidademorta": 21685, "metropole-ruinas": 17462, "metropole-nexuszero": 21003, "nexus-cidademorta": 16935, "nexus-ruinas": 11674, "nexus-nexuszero": 14596, "cidademorta-ruinas": 5386, "cidademorta-nexuszero": 4489, "ruinas-nexuszero": 3608}}
+
+== 23:16:21 10_fotos: Tools/Mundo/foto_mundo8k.py f1 cima obliqua carmesin velmora mundo=30k
+   (commit livre: 19 GB)
+FOTO8K {"arquivos": ["C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Docs/Evidencias/Mundo30k/f1_cima.png", "C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Docs/Evidencias/Mundo30k/f1_obliqua.png", "C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Docs/Evidencias/Mundo30k/f1_carmesin.png", "C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Docs/Evidencias/Mundo30k/f1_velmora.png"]}
+
+== 23:17:52 11_sujos: Saved/sujos.py
+   (commit livre: 2 GB)
+!! só 2 GB de folga de memória (mínimo 6): reinicie o editor antes de continuar

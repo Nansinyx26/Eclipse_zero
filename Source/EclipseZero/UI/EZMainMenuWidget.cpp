@@ -23,7 +23,9 @@
 #include "SaveSystem/EZSaveSubsystem.h"
 #include "Styling/CoreStyle.h"
 #include "UI/EZPayloadButton.h"
+#include "WorldExpansion/EZWorldExpansionSettings.h"
 
+// mapa clássico de 2 km; o mapa que o jogo abre de fato vem de UEZWorldExpansionSettings::GetGameMapPackage (Fase 1)
 const TCHAR* UEZMainMenuWidget::GameMapPath = TEXT("/Game/EclipseZero/Maps/L_Eclipse_Mundo");
 
 namespace
@@ -270,5 +272,7 @@ void UEZMainMenuWidget::StartGame(FName HeroId, int32 LoadSlot)
 		Saves->PendingLoadSlot = LoadSlot;
 	}
 	UE_LOG(LogEclipseZero, Log, TEXT("Menu: entrando no mundo com %s%s."), *HeroId.ToString(), LoadSlot >= 0 ? TEXT(" (continuar)") : TEXT(""));
-	UGameplayStatics::OpenLevel(this, FName(GameMapPath), true, FString::Printf(TEXT("Hero=%s"), *HeroId.ToString()));
+	// expansão do mundo (Fase 1): mapa expandido (~30 km) com bEnableWorldExpansion, senão o clássico de 2 km
+	UGameplayStatics::OpenLevel(this, FName(*UEZWorldExpansionSettings::GetGameMapPackage()), true,
+		FString::Printf(TEXT("Hero=%s"), *HeroId.ToString()));
 }

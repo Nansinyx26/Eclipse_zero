@@ -1,0 +1,23 @@
+== 22:34:33 00_sujos: Saved/sujos.py
+   (commit livre: 24 GB)
+SUJOS [] []
+
+== 22:34:35 00_pie: Tools/Testes/pie.py estado
+   (commit livre: 24 GB)
+PIE_ESTADO False
+
+== 22:34:37 01_criar: Tools/Mundo/criar_mundo8k.py mundo=30k
+   (commit livre: 24 GB)
+MUNDO8K {"mapa": "criado", "mundo": "/Game/EclipseZero/Maps/L_Eclipse_Mundo_30k.L_Eclipse_Mundo_30k", "material_base": "/Engine/OpenWorldTemplate/LandscapeMaterial/M_ProcGrid.M_ProcGrid", "apagadas": 65, "material": "/Game/EclipseZero/Mundo/Terreno/M_Terreno_8k.M_Terreno_8k", "paisagem": "Paisagem_30k", "limites_m": [0, 0, 0], "salvo": {"salvos": 0, "ok": true, "fora": 0}, "proxies": 900, "perfil": "30k"}
+
+== 23:00:19 02_limpar: Tools/Mundo/limpar_paisagens.py apagar mundo=30k
+   (commit livre: 14 GB)
+LIMPAR {"proxies": 901, "grupos": {"Paisagem_30k": 901}, "manter": "Paisagem_30k", "apagados": 0, "salvo": {"salvos": 0, "ok": true, "fora": 0}}
+
+== 23:00:27 03_agua: Tools/Mundo/agua_mundo8k.py mundo=30k
+   (commit livre: 12 GB)
+AGUA8K {"erros": [], "oceano": "Agua_Oceano", "rios": [["rio_da_montanha", 194], ["rio_do_sul", 82], ["rio_sombrio", 97]], "lagos": ["lago_gelado"], "zonas": 1, "salvo": {"salvos": 0, "ok": true, "fora": 0}}
+
+== 23:01:22 04_inicio: Tools/Mundo/inicio_mundo8k.py carmesin mundo=30k
+   (commit livre: 4 GB)
+!! só 4 GB de folga de memória (mínimo 6): reinicie o editor antes de continuar

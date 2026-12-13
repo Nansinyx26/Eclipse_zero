@@ -11,6 +11,9 @@ import json
 import sys
 
 import unreal
+import sys as _sys_salvar
+_sys_salvar.path.insert(0, 'C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Tools/Mundo')
+from perfil_mundo import salvar_mapa  # noqa: E402  (salva só o mapa do perfil, nunca Save All)
 import sys as _sys_perfil
 _sys_perfil.path.insert(0, 'C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Tools/Mundo')
 from perfil_mundo import perfil as _perfil  # noqa: E402
@@ -131,5 +134,5 @@ if 'limpar' not in sys.argv[1:]:
         r['blocos'] += 1
         r['instancias'] += v.get_editor_property('placed_instances')
     unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).save_current_level()
-    unreal.EditorLoadingAndSavingUtils.save_dirty_packages(True, True)
+    r['salvo'] = salvar_mapa()
 print('FLORA8K ' + json.dumps(r, ensure_ascii=False))

@@ -23,8 +23,14 @@ RPG de ação dark futurista (ano 2189, a IA NEXUS, o protagonista Kael Veyron) 
 
 **Pedidos e expansão do mundo (2026-12-11):**
 - `pedidos/`: um arquivo por pedido + [pedidos/STATUS.md](pedidos/STATUS.md); regras em [pedidos/REGRAS_PEDIDOS.md](pedidos/REGRAS_PEDIDOS.md).
+- **Git (desde 2026-12-12):**
+  - repositório local com LFS; remoto `origin` = `github.com/Nansinyx26/Eclipse_zero` (**público**);
+  - fica fora (`.gitignore`): `Content/`, o plugin VolumetricSuperStorm, `Data/`, `SourceArt/` e os gerados da Unreal;
+  - binários pelo LFS (`.gitattributes`);
+  - nada de conteúdo do Fab no repositório público (a licença proíbe redistribuir).
 - [Docs/prompts/PROMPT_MESTRE_ECLIPSE_ZERO_v2.5.md](Docs/prompts/PROMPT_MESTRE_ECLIPSE_ZERO_v2.5.md): expansão do mundo (Castelo Real, Ilhas Celestes, 15 cidades), por fases com aprovação.
 - [docs/eclipse-zero/FASE_0_RELATORIO.md](docs/eclipse-zero/FASE_0_RELATORIO.md): auditoria da Fase 0 (aguarda `APROVADO: FASE 1`). Referências visuais em `Reference/`.
+- [docs/eclipse-zero/FASE_1_RELATORIO.md](docs/eclipse-zero/FASE_1_RELATORIO.md): Fase 1, mundo expandido de 30 km (`L_Eclipse_Mundo_30k`, chave `bEnableWorldExpansion`); roteiro `Tools/Mundo/fase1_mundo.sh`.
 
 **Migração:**
 - [Docs/PARIDADE.md](Docs/PARIDADE.md): tabela de paridade (funcionalidade, comportamento original, implementação, recursos, situação, teste) e os 18 testes do adendo.

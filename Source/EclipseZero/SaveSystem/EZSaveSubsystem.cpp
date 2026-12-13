@@ -9,7 +9,9 @@
 #include "EclipseZero.h"
 #include "Inventory/EZInventoryComponent.h"
 #include "Kismet/GameplayStatics.h"
+#include "Misc/PackageName.h"
 #include "SaveSystem/EZSaveGame.h"
+#include "WorldExpansion/EZWorldExpansionSettings.h"
 
 bool UEZSaveSubsystem::SaveHero(AEZHeroCharacter* Hero, int32 Slot)
 {
@@ -138,7 +140,22 @@ bool UEZSaveSubsystem::LoadIntoHero(AEZHeroCharacter* Hero, int32 Slot)
 	{
 		Hero->RestoreRemovedArmorPieces(Save->RemovedArmorPieces);
 	}
-	Hero->TeleportTo(Save->Location, Save->Rotation);
+	// Expansão do mundo (Fase 1): um salvamento feito em outro mapa (ex.: o clássico de 2 km, agora que o jogo abre o
+	// mundo expandido de ~30 km) guarda uma posição que não vale aqui. Progresso, inventário e o resto continuam valendo; o herói
+	// fica onde nasceu (PlayerStart). Salvamentos sem mapa (antigos) contam como do mapa clássico (Config).
+	const FString SavedMap = Save->MapPath.IsEmpty()
+		? FPackageName::GetShortName(GetDefault<UEZWorldExpansionSettings>()->ClassicWorldMap.GetLongPackageName())
+		: Save->MapPath;
+	const FString CurrentMap = UGameplayStatics::GetCurrentLevelName(Hero, true);
+	if (SavedMap.Equals(CurrentMap, ESearchCase::IgnoreCase))
+	{
+		Hero->TeleportTo(Save->Location, Save->Rotation);
+	}
+	else
+	{
+		UE_LOG(LogEclipseZero, Log, TEXT("Salvamento do mapa %s carregado em %s: posição mantida no início."),
+			*SavedMap, *CurrentMap);
+	}
 	Hero->SetCameraMode(static_cast<EEZCameraMode>(FMath::Min<uint8>(Save->CameraMode, 1)));
 	UE_LOG(LogEclipseZero, Log, TEXT("Carregado %s: nível %d, %d XP."), *SlotName(Slot), Save->Level, Save->XP);
 	return true;

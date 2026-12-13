@@ -1,0 +1,1 @@
+AGUA8K {"erros": [], "oceano": "Agua_Oceano", "rios": [["rio_da_montanha", 129], ["rio_do_sul", 55], ["rio_sombrio", 64]], "lagos": ["lago_gelado"], "zonas": 1, "salvo": {"salvos": 0, "ok": true, "fora": 0}}

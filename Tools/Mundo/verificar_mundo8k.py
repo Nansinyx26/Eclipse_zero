@@ -1,5 +1,5 @@
 """Verifica o mundo expandido L_Eclipse_Mundo_8k no editor (roda no editor):
-    python -I Tools/UnrealRemote/ez_remote.py Tools/Mundo/verificar_mundo8k.py
+    python -I Tools/UnrealRemote/ez_remote.py Tools/Mundo/verificar_mundo8k.py [mundo=20k]
 1) dimensões reais da paisagem (limites dos proxies), 2) chão no centro de cada região (traço vertical) contra a
 altura esperada (Data/Mundo8k/layout.json), 3) continuidade: traços numa linha leste-oeste e norte-sul (saltos > 6 m
 entre pontos a 20 m), 4) distâncias reais entre cidades (centros). Imprime MUNDO8K_TESTE {json}.
@@ -10,7 +10,10 @@ import math
 import unreal
 
 RAIZ = 'C:/EclipseZero/EclipseZero_Unreal/EclipseZero/'
-L = json.load(open(RAIZ + 'Data/Mundo8k/layout.json', encoding='utf-8'))
+import sys  # noqa: E402
+sys.path.insert(0, RAIZ + 'Tools/Mundo')
+from perfil_mundo import perfil  # noqa: E402
+L = json.load(open(RAIZ + perfil()['dados'] + '/layout.json', encoding='utf-8'))   # 'mundo=20k' usa Data/Mundo20k
 UES = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
 EAS = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
 mundo = UES.get_editor_world()

@@ -1,0 +1,3 @@
+C:/EclipseZero/EclipseZero_Unreal/EclipseZero/Tools/Mundo/povoar_fauna8k.py:70: DeprecationWarning: TraceTypeQuery: Enum entry 'TraceTypeQuery.TRACE_TYPE_QUERY1' is deprecated: Use 'TraceTypeQuery.ECC_VISIBILITY'
+  unreal.TraceTypeQuery.TRACE_TYPE_QUERY1, True, [], unreal.DrawDebugTrace.NONE, True)
+FAUNA8K {"animais": 1468, "grupos": {"ovelha": 412, "cavalo": 129, "cao_neve": 20, "cabra": 143, "galinha": 499, "beagle": 103, "raposa": 94, "lobo_cinzento": 68}, "erros": [], "salvo": {"salvos": 0, "ok": true, "fora": 0}}

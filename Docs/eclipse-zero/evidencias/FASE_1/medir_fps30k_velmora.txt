@@ -1,0 +1,8 @@
+== fps fps30k_velmora  2026-12-12 23:29  mapa /Game/EclipseZero/Maps/L_Eclipse_Mundo_30k  2560x1440  -game -nosound  ExecCmds: t.MaxFPS 0,r.VSync 0,ez.IrPara -447720 334080
+ABORTADO: RAM livre 1486 MB
+RAM livre mínima do PC durante a medição: 1486 MB
+editor aberto durante a medição: 1
+csv: %LOCALAPPDATA%/UnrealEngine/5.8/Saved/Profiling/CSV/Profile(20261212_232856).csv
+-- carregamento (log do jogo) --
+-- avisos e erros do log do jogo, por categoria --
+total avisos:   total erros: 
